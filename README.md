@@ -1,6 +1,8 @@
-## NeetCode Solutions - @KaziShahHamza
 
 My solutions and practice progress from the **NeetCode 250** roadmap, using **C++** to strengthen DSA fundamentals and prepare for software engineering interviews.
+
+## NeetCode Solutions - @KaziShahHamza
+
 
 ## Goal
 
